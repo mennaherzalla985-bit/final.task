@@ -1,0 +1,99 @@
+body {
+ 
+ background-color: #cceeff;
+ color: #333;
+ line-height: 1.8;
+ margin: 0;
+ padding: 20px;
+ text-align: center;
+ font-family:Arial;
+ }
+ h1{
+  color: #ff66a3;
+  font-size:28px;
+  
+  
+  }
+  ol,ul{
+   display: inline -block;
+   text-align: right ;
+   
+   }
+   table{
+   border-collapse:collapse;
+   margin:auto;
+   background-color:white;
+   }
+   th,td{
+   border:1px solid#999;
+   padding:8px 15px;
+   }
+   th{
+   background-color: #ffd6e5;
+   }
+   button {
+   background-color:#a06ee1;
+   color: white;
+   border:none;
+   padding:10px 18px;
+   margin: 5px;
+   border-radius: 8px;
+   font-size: 16px
+   }
+   
+   
+    
+    
+    
+    
+    
+   
+    
+    
+   
+    
+     
+     
+     
+      
+     
+     
+       
+       
+        
+       
+        
+        
+      
+     
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
